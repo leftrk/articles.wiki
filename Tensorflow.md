@@ -1,3 +1,0 @@
-`tf.where`
-
-`tf.IndexedSlices`
